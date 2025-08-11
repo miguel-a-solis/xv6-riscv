@@ -22,6 +22,17 @@ sys_getpid(void)
 }
 
 uint64
+sys_getppid(void)
+{
+    struct proc *p = myproc();
+    if (p->parent) {
+        return p->parent->pid;
+    } else {
+        return 0;  // O -1 si no hay padre
+    }
+}
+
+uint64
 sys_fork(void)
 {
   return fork();
