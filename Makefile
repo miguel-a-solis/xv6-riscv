@@ -139,7 +139,7 @@ UPROGS=\
 	$U/_grind\
 	$U/_wc\
 	$U/_zombie\
-	$U/_programa\
+	$U/_policia\
 	$U/_programa2\
 
 fs.img: mkfs/mkfs README $(UPROGS)
